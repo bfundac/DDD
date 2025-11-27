@@ -1,0 +1,84 @@
+﻿[2025-11-16 13:53:04.594] [INFO] [Thread:1] DiagnosticLogger已初始化，日志级别：Info
+[2025-11-16 13:53:04.594] [INFO] [Thread:1] 应用程序启动
+[2025-11-16 13:53:04.682] [INFO] [Thread:1] 数据库表结构创建成功
+[2025-11-16 13:53:04.687] [INFO] [Thread:1] 数据库初始化成功
+[2025-11-16 13:53:04.687] [INFO] [Thread:1] 数据库初始化成功
+[2025-11-16 13:53:04.688] [INFO] [Thread:1] Language.sil加载成功，共44条配置
+[2025-11-16 13:53:04.688] [INFO] [Thread:1] 切换语言: 1
+[2025-11-16 13:53:04.688] [INFO] [Thread:1] 基础设施层初始化完成
+[2025-11-16 13:53:04.713] [INFO] [Thread:1] LanguageSelectionForm加载，当前语言：2
+[2025-11-16 13:53:06.518] [INFO] [Thread:1] Sys.ini保存成功
+[2025-11-16 13:53:06.518] [INFO] [Thread:1] 保存语言设置：1
+[2025-11-16 13:53:06.524] [INFO] [Thread:1] 切换语言: 0
+[2025-11-16 13:53:06.558] [INFO] [Thread:1] 加载患者列表：共12条记录
+[2025-11-16 13:53:06.563] [INFO] [Thread:1] 患者管理窗体加载完成
+[2025-11-16 13:53:09.274] [INFO] [Thread:1] 进入患者主界面：NO=12, Name=图像测试患者
+[2025-11-16 13:53:09.319] [INFO] [Thread:1] ImageManager设置当前患者：NO=12, Name=图像测试患者
+[2025-11-16 13:53:09.343] [INFO] [Thread:1] 枚举视频设备完成，共1个设备
+[2025-11-16 13:53:09.351] [INFO] [Thread:1] 枚举视频设备完成，共1个设备
+[2025-11-16 13:53:09.480] [INFO] [Thread:1] 设置分辨率: 640x480
+[2025-11-16 13:53:09.480] [INFO] [Thread:1] 视频设备初始化成功: @device:pnp:\\?\usb#vid_eb1a&pid_5138&mi_00#6&1348...
+[2025-11-16 13:53:09.483] [INFO] [Thread:1] 视频预览已启动
+[2025-11-16 13:53:09.483] [INFO] [Thread:1] VideoCaptureHandler初始化成功
+[2025-11-16 13:53:09.483] [INFO] [Thread:1] VideoCapture初始化成功：设备索引=0
+[2025-11-16 13:53:09.483] [INFO] [Thread:1] VideoCaptureForm已创建并订阅事件
+[2025-11-16 13:53:09.483] [WARNING] [Thread:1] 手柄功能未启用，无法启动监听
+[2025-11-16 13:53:09.499] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\006.png_143x143
+[2025-11-16 13:53:09.518] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\016.png_143x143
+[2025-11-16 13:53:09.528] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\017.png_143x143
+[2025-11-16 13:53:09.539] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\018.png_143x143
+[2025-11-16 13:53:09.549] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\019.png_143x143
+[2025-11-16 13:53:09.564] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\020.png_143x143
+[2025-11-16 13:53:09.576] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\027.png_143x143
+[2025-11-16 13:53:09.589] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\028.png_143x143
+[2025-11-16 13:53:09.589] [INFO] [Thread:1] 加载缩略图：共8张
+[2025-11-16 13:53:09.589] [INFO] [Thread:1] 新订阅者已添加，当前订阅者数量=1
+[2025-11-16 13:53:09.592] [INFO] [Thread:1] MainForm加载完成：患者NO=12
+[2025-11-16 13:53:15.343] [INFO] [Thread:1] 切换语言: 1
+[2025-11-16 13:53:15.343] [INFO] [Thread:1] 应用语言：索引=1
+[2025-11-16 13:53:15.350] [INFO] [Thread:1] 枚举视频设备完成，共1个设备
+[2025-11-16 13:53:15.365] [INFO] [Thread:1] 加载分辨率列表：共4个选项
+[2025-11-16 13:53:15.366] [INFO] [Thread:1] 新订阅者已添加，当前订阅者数量=2
+[2025-11-16 13:53:15.366] [INFO] [Thread:1] VideoCaptureForm初始化完成
+[2025-11-16 13:53:15.366] [WARNING] [Thread:1] 订阅者已存在，跳过重复订阅
+[2025-11-16 13:53:15.366] [INFO] [Thread:1] VideoCaptureForm显示，重新订阅视频帧
+[2025-11-16 13:53:42.203] [INFO] [Thread:1] 保存临时图片成功：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\029.png
+[2025-11-16 13:53:43.997] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\006.png_143x143
+[2025-11-16 13:53:43.998] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\016.png_143x143
+[2025-11-16 13:53:43.999] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\017.png_143x143
+[2025-11-16 13:53:44.000] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\018.png_143x143
+[2025-11-16 13:53:44.000] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\019.png_143x143
+[2025-11-16 13:53:44.001] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\020.png_143x143
+[2025-11-16 13:53:44.002] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\027.png_143x143
+[2025-11-16 13:53:44.004] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\028.png_143x143
+[2025-11-16 13:53:44.013] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\029.png_143x143
+[2025-11-16 13:53:44.013] [INFO] [Thread:1] 加载缩略图：共9张
+[2025-11-16 13:53:44.015] [INFO] [Thread:1] 接收到捕获事件，已刷新缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\029.png
+[2025-11-16 13:53:44.015] [INFO] [Thread:1] 捕获图像成功：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\029.png
+[2025-11-16 13:53:44.615] [INFO] [Thread:1] 保存临时图片成功：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\030.png
+[2025-11-16 13:53:45.065] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\006.png_143x143
+[2025-11-16 13:53:45.065] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\016.png_143x143
+[2025-11-16 13:53:45.066] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\017.png_143x143
+[2025-11-16 13:53:45.067] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\018.png_143x143
+[2025-11-16 13:53:45.067] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\019.png_143x143
+[2025-11-16 13:53:45.068] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\020.png_143x143
+[2025-11-16 13:53:45.069] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\027.png_143x143
+[2025-11-16 13:53:45.069] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\028.png_143x143
+[2025-11-16 13:53:45.070] [INFO] [Thread:1] 从缓存获取缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\029.png_143x143
+[2025-11-16 13:53:45.080] [INFO] [Thread:1] 生成缩略图成功并缓存：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\030.png_143x143
+[2025-11-16 13:53:45.082] [INFO] [Thread:1] 加载缩略图：共10张
+[2025-11-16 13:53:45.082] [INFO] [Thread:1] 接收到捕获事件，已刷新缩略图：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\030.png
+[2025-11-16 13:53:45.082] [INFO] [Thread:1] 捕获图像成功：D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Picture\temp\12\030.png
+[2025-11-16 13:53:46.517] [INFO] [Thread:1] 订阅者已移除，当前订阅者数量=1
+[2025-11-16 13:53:46.517] [INFO] [Thread:1] VideoCaptureForm已隐藏（预览继续）
+[2025-11-16 13:53:46.517] [WARNING] [Thread:1] 订阅者不在列表中，无法移除
+[2025-11-16 13:53:46.517] [INFO] [Thread:1] VideoCaptureForm已隐藏（预览继续）
+[2025-11-16 13:53:46.534] [INFO] [Thread:1] 打开VideoCaptureForm
+[2025-11-16 13:53:48.117] [INFO] [Thread:1] 订阅者已移除，当前订阅者数量=0
+[2025-11-16 13:53:48.406] [INFO] [Thread:1] 视频预览已停止
+[2025-11-16 13:53:48.406] [INFO] [Thread:1] 视频设备资源已释放
+[2025-11-16 13:53:48.406] [INFO] [Thread:1] HidButtonMonitor已释放
+[2025-11-16 13:53:48.406] [INFO] [Thread:1] MainForm关闭，资源已释放
+[2025-11-16 13:53:48.441] [INFO] [Thread:1] 加载患者列表：共12条记录
+[2025-11-16 13:53:49.495] [INFO] [Thread:1] 应用程序正常退出
+[2025-11-16 13:53:49.495] [INFO] [Thread:1] 释放单实例锁

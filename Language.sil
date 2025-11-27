@@ -1,0 +1,57 @@
+; Language Configuration File
+; Format: ControlName.PropertyName=English~!@#SimplifiedChinese~!@#TraditionalChinese~!@#Spanish~!@#German
+
+; ImageNumberDialog
+ImageNumberDialog.Text=Image Setting~!@#图像数量设置~!@#圖像數量設置~!@#Configuración de Imagen~!@#Bildeinstellung
+lblImageNumber.Text=Image Number:~!@#图像数量:~!@#圖像數量:~!@#Número de Imágenes:~!@#Bildanzahl:
+btnOK.Text=OK~!@#确定~!@#確定~!@#Aceptar~!@#OK
+btnCancel.Text=Cancel~!@#取消~!@#取消~!@#Cancelar~!@#Abbrechen
+
+; ImageSourceDialog
+ImageSourceDialog.Text=Image Source~!@#图像源~!@#圖像源~!@#Fuente de Imagen~!@#Bildquelle
+
+; Common Buttons
+Button_OK.Text=OK~!@#确定~!@#確定~!@#Aceptar~!@#OK
+Button_Cancel.Text=Cancel~!@#取消~!@#取消~!@#Cancelar~!@#Abbrechen
+Button_Add.Text=Add~!@#添加~!@#添加~!@#Agregar~!@#Hinzufügen
+Button_Edit.Text=Edit~!@#编辑~!@#編輯~!@#Editar~!@#Bearbeiten
+Button_Delete.Text=Delete~!@#删除~!@#刪除~!@#Eliminar~!@#Löschen
+Button_Search.Text=Search~!@#搜索~!@#搜索~!@#Buscar~!@#Suchen
+Button_Exit.Text=Exit~!@#退出~!@#退出~!@#Salir~!@#Beenden
+Label_Name.Text=Name~!@#姓名~!@#姓名~!@#Nombre~!@#Name
+
+; PatientManagementForm
+PatientManagementForm.Text=Patient Management~!@#患者管理~!@#患者管理~!@#Gestión de Pacientes~!@#Patientenverwaltung
+lblNo.Text=NO:~!@#编号:~!@#編號:~!@#NO:~!@#NR:
+lblName.Text=Name:~!@#姓名:~!@#姓名:~!@#Nombre:~!@#Name:
+lblIdentityCard.Text=Identity Card:~!@#身份证:~!@#身份證:~!@#Tarjeta de Identidad:~!@#Personalausweis:
+lblTel.Text=Tel:~!@#电话:~!@#電話:~!@#Teléfono:~!@#Tel:
+btnAdd.Text=Add~!@#添加~!@#添加~!@#Agregar~!@#Hinzufügen
+btnEdit.Text=Edit~!@#编辑~!@#編輯~!@#Editar~!@#Bearbeiten
+btnDelete.Text=Delete~!@#删除~!@#刪除~!@#Eliminar~!@#Löschen
+btnSearch.Text=Search~!@#搜索~!@#搜索~!@#Buscar~!@#Suchen
+btnEnter.Text=Enter~!@#进入~!@#進入~!@#Entrar~!@#Eingeben
+btnClear.Text=Clear~!@#清空~!@#清空~!@#Borrar~!@#Löschen
+dgvPatients.No=No~!@#编号~!@#編號~!@#No~!@#Nr
+dgvPatients.Name=Name~!@#姓名~!@#姓名~!@#Nombre~!@#Name
+dgvPatients.IdentityCard=Identity Card~!@#身份证~!@#身份證~!@#Tarjeta de Identidad~!@#Personalausweis
+dgvPatients.Tel=Tel~!@#电话~!@#電話~!@#Teléfono~!@#Tel
+
+; MainForm
+MainForm.Text=Dental - Main Window~!@#牙科 - 主窗口~!@#牙科 - 主窗口~!@#Dental - Ventana Principal~!@#Dental - Hauptfenster
+btnSelectCancel.Select=Select~!@#选择~!@#選擇~!@#Seleccionar~!@#Auswählen
+btnSelectCancel.Cancel=Cancel~!@#取消选择~!@#取消選擇~!@#Cancelar~!@#Abbrechen
+btnCapture.Text=Capture~!@#捕获~!@#捕獲~!@#Capturar~!@#Aufnahme
+btnDelete.Text=Delete~!@#删除~!@#刪除~!@#Eliminar~!@#Löschen
+btnSaveAs.Text=Save As~!@#另存为~!@#另存為~!@#Guardar Como~!@#Speichern Als
+btnCompare.Text=Compare~!@#对比~!@#對比~!@#Comparar~!@#Vergleichen
+btnPrint.Text=Print~!@#打印~!@#打印~!@#Imprimir~!@#Drucken
+btnImageSource.Text=Image Source~!@#图像源~!@#圖像源~!@#Fuente de Imagen~!@#Bildquelle
+btnExit.Text=Exit~!@#退出~!@#退出~!@#Salir~!@#Beenden
+grpClient.Text=Client~!@#客户信息~!@#客戶信息~!@#Cliente~!@#Kunde
+lblNoLabel.Text=NO:~!@#编号:~!@#編號:~!@#NO:~!@#NR:
+lblNameLabel.Text=NAME:~!@#姓名:~!@#姓名:~!@#NOMBRE:~!@#NAME:
+lblIdCardLabel.Text=ID CARD:~!@#身份证:~!@#身份證:~!@#TARJETA ID:~!@#AUSWEIS:
+lblTelLabel.Text=TEL:~!@#电话:~!@#電話:~!@#TEL:~!@#TEL:
+menuLanguage.Text=Language~!@#语言~!@#語言~!@#Idioma~!@#Sprache
+menuImageNumber.Text=Image Number~!@#图像数量~!@#圖像數量~!@#Número de Imágenes~!@#Bildanzahl

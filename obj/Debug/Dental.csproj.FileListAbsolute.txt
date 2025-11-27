@@ -1,0 +1,17 @@
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Language.sil
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Dental.exe.config
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Dental.exe
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\Dental.pdb
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\AForge.dll
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\AForge.Video.DirectShow.dll
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\AForge.Video.dll
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\System.Data.SQLite.dll
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\System.Data.SQLite.xml
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\AForge.xml
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\AForge.Video.xml
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\bin\Debug\AForge.Video.DirectShow.xml
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\obj\Debug\Dental.csproj.AssemblyReference.cache
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\obj\Debug\Dental.csproj.CoreCompileInputs.cache
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\obj\Debug\Dental.csproj.Up2Date
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\obj\Debug\Dental.exe
+D:\bfundfuzhou\hui1218\zhang\Dev\Dental\obj\Debug\Dental.pdb
